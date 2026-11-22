@@ -1144,6 +1144,7 @@ supplementalCIImages:
 # Backfill from QCI → app.ci (ci-images-mirror). Key = namespace/name:tag on app.ci.
 # Empty {} uses default quay-proxy…/openshift/ci:<ns>_<name>_<tag>.
 qciToAppCIImages:
+  ci/hi-go:1.27: {}
   ocp/4.11:tools: {}
   ocp/4.12:ovn-kubernetes: {}
   ocp/4.12:tools: {}
